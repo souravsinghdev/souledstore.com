@@ -1,0 +1,651 @@
+body {
+    margin: 0px;
+    font-family: "Source Sans Pro", sans-serif !important;
+}
+
+/* menu bar css start from here */
+.background-color {
+    background-color: red;
+    font-family: "Source Sans Pro", sans-serif !important;
+    color: white !important;
+}
+
+/* navbar eyes css start from here */
+.logo {
+    position: relative;
+}
+
+.eyes{
+    position: absolute;
+    left: 8px !important;
+    top: 20px !important;
+}
+
+.blink {
+    animation: blink 1s ease-in-out 1;
+}
+
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+    25% {
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    75% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+
+/* navbar eyes css end here */
+
+/*  */
+.font-size {
+    padding: 20px 20px;
+    font-size: 10px;
+    color: white !important;
+    text-align: center !important;
+    font-family: "Source Sans Pro", sans-serif;
+}
+
+.font-changes {
+    padding: 0px 0px;
+    font-size: 25px;
+    color: white;
+    text-align: center;
+}
+
+/*  */
+
+/*  women dress section start from here */
+.change {
+    margin: 0px;
+}
+
+.size {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/*  women dress section end here */
+
+.auto {
+    width: auto;
+    height: auto;
+}
+
+@media (max-width: 991px) {
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .navbar-toggler {
+        border: none;
+    }
+}
+
+/* footer css start from here */
+
+.footer-background-changes {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.footer-size {
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+/* footer css end here */
+
+/* img session css start from here */
+
+.changes {
+    color: #58595b;
+    font-weight: 700;
+    font-size: 1em;
+    font-family: "Source Sans Pro", sans-serif;
+}
+
+.font {
+    font-size: 15px;
+    color: #a7a9ac;
+}
+
+.img-session-font {
+    color: #58595b;
+    font-weight: 700;
+    font-family: "Source Sans Pro", sans-serif;
+}
+
+.
+/* img session css end here */
+
+.color-list-container {
+    overflow-x: auto;
+    white-space: nowrap;
+    max-width: 100%;
+    scrollbar-width: thin;
+}
+
+.color-parent {
+    flex-shrink: 0;
+    display: inline-flex;
+    margin: 10px 8px 8px 0;
+    width: 24px;
+    height: 24px;
+    border-radius: 5px;
+    border: 2px solid transparent;
+}
+
+.color-child {
+    width: 100%;
+    height: 100%;
+    border: 1px solid;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.border-changes {
+    border-radius: 25px;
+    border-style: solid;
+    color: grey;
+    font-size: 14px;
+}
+
+.text-changes {
+    color: #7aa1a2;
+    font-size: 14px;
+}
+
+.click-change {
+    border: 1px solid grey;
+    padding: 6px 15px;
+    border-radius: 5px;
+}
+
+.change-color {
+    background-color: #E53322;
+    font-size: 12px;
+    padding: 5px 40px 5px 40px;
+    font-family: "Source Sans Pro", sans-serif;
+}
+
+.change-item {
+    color: #4b8b8c;
+    border: black;
+    font-size: 12px;
+    padding: 5px 40px 5px 40px;
+}
+
+.font-containt-changes {
+    font-size: 25px;
+}
+
+.input-size-changes {
+    width: 525px;
+    line-height: 30px;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.box {
+    border: 1px solid;
+}
+
+.text-right {
+    padding-left: 360px;
+    color: #59595b;
+}
+
+.font-family {
+    font-family: "Source Sans Pro", sans-serif;
+    font-weight: 900;
+    color: #58595b;
+    font-size: 14px;
+}
+
+.countainer-font-change {
+    font-size: 14px;
+    font-family: "Source Sans Pro", sans-serif;
+}
+
+.color {
+    font-family: "Source Sans Pro", sans-serif;
+    font-weight: 400;
+    color: #58595b;
+    font-size: 15px;
+}
+
+.radius {
+    border-radius: 0px !important;
+    border: 1px solid black !important;
+}
+
+.card-header-changes {
+    background-color: white !important;
+}
+
+.img-changes {
+    padding-left: 403px;
+}
+
+.font-style-changes {
+    font-family: "Source Sans Pro", sans-serif;
+}
+
+a {
+    text-decoration: none !important;
+}
+
+.class-border-style {
+    border-top: 1px !important;
+    border-left: 0px !important;
+    border-bottom: 1px !important;
+    border-right: 0px !important;
+}
+
+.newbread {
+    font: 12px "Source Sans Pro", sans-serif;
+    font-weight: 400;
+    color: #a7a9ac;
+    padding-left: 90px;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.drop-menu {
+    display: none;
+    position: fixed;
+    z-index: 1;
+}
+
+.drop-menu p {
+    display: block;
+}
+
+.drop-menu p:hover {
+    background-color: #f1f1f1;
+}
+
+.dropdown:hover .drop-menu {
+    display: block;
+}
+
+.dropdown:hover .dropbtn {
+    background-color: #3e8e41;
+}
+
+.font-weight {
+    font-weight: 900;
+    font-size: 15px;
+    color: #58595b;
+    font-family: "Source Sans Pro", sans-serif;
+}
+
+.input-changes {
+    width: 98%;
+    height: 35px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.input-changes:hover {
+    border-color: dodgerblue;
+}
+
+.span-changes {
+    border: 1px solid black;
+}
+
+.border-new-changes {
+    border-radius: 10px;
+    border-style: solid;
+    color: grey;
+    font-size: 14px;
+}
+
+.new-changes-border {
+    border: 1px solid black;
+    padding-top: 10px;
+    margin: 25px;
+    align-content: center;
+}
+
+.decoration {
+    text-decoration: underline;
+    font-size: 15px;
+    color: red;
+}
+
+.input-size {
+    width: 300px;
+    height: 35px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.button-changes {
+    border-radius: 10px;
+    line-height: 30px;
+    padding-top: 4px;
+    padding-bottom: 3px;
+    font-weight: 400;
+    font-size: 15px;
+    color: white;
+    background-color: #ed2d2f;
+    text-transform: uppercase !important;
+    font-family: "Source Sans Pro", sans-serif;
+}
+/*
+.size {
+    padding-left: 200px;
+}
+*/
+.contant-format-changes {
+    font-size: 13px;
+    color: #58595b;
+    padding-right: 70px;
+}
+
+.width-changes {
+    width: 90%;
+}
+
+.bg-color {
+    background-color: #117a7a;
+    color: white;
+    font-weight: 400;
+}
+
+.padding {
+    padding-left: 200px !important;
+}
+
+.font-style {
+    font-size: 13px;
+    font-weight: 400 !important;
+}
+
+.width-changes {
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+    padding: 20px;
+}
+
+.box {
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.bg-color {
+    background-color: #407879;
+    color: white;
+    border: none;
+}
+
+.register-card {
+    max-width: 600px;
+}
+
+.bg-color {
+    background-color: #407879;
+    color: white;
+}
+
+.form-changes {
+    position: relative; /* Needed for input positioning */
+    transform: translate(-50%, -50%);
+    transition: all 1s;
+    width: 40px;
+    height: 15px;
+    background: white;
+    box-sizing: border-box;
+    border-radius: 25px;
+    border: 4px solid white;
+    padding: 5px;
+}
+
+.form-changes input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 42.5px;
+    line-height: 30px;
+    outline: 0;
+    border: 0;
+    display: none;
+    font-size: 1em;
+    border-radius: 20px;
+    padding: 0px 20px;
+}
+
+.form-changes .fa {
+    box-sizing: border-box;
+    padding: 3px;
+    width: 42.5px;
+    height: 42.5px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 50%;
+    color: #ff0000;
+    text-align: center;
+    font-size: 1.2em;
+    transition: all 1s;
+}
+
+.form-changes:hover {
+    width: 200px;
+    cursor: pointer;
+}
+
+.form-changes:hover input {
+    display: block;
+}
+
+.form-changes:hover .fa {
+    background: black;
+    color: white !important;
+}
+
+/* slide bar start from here */
+.sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #111;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+
+.sidenav a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidenav a:hover {
+    color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+
+@media screen and (max-height: 450px) {
+    .sidenav {
+        padding-top: 25px;
+    }
+    .sidenav a {
+        font-size: 70px;
+    }
+}
+
+/* slidbar end here */
+
+
+/* Navbar hover dropdown support */
+.navbar .dropdown:hover > .dropdown-menu {
+  display: block;
+  margin-top: 0;
+}
+
+/* Dropdown menu style override for dark theme */
+.dropdown-menu {
+  background-color: #0d6efd; /* Bootstrap's dark bg */
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.dropdown-item {
+  color: #ffffff;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.dropdown-item:hover {
+  background-color: #0d6efd !important;
+  color: #ffffff;
+}
+
+/* Navbar brand logo and eyes */
+.navbar-brand img {
+  vertical-align: middle;
+}
+
+/* Blinking eyes animation */
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.blink {
+  animation: blink 1.5s infinite;
+}
+
+/* Form search input */
+form input[type="search"] {
+  background-color: #343a40;
+  border: 1px solid #555;
+  color: #fff;
+}
+
+form input[type="search"]::placeholder {
+  color: #ccc;
+}
+
+form .btn-outline-light:hover {
+  background-color: #ffffff;
+  color: #000;
+}
+
+/* User login/logout display styling */
+.navbar div span,
+
+.navbar div a {
+  color: #f8f9fa !important;
+  font-size: 0.9rem !important;
+  text-decoration: none !important;
+}
+
+.navbar div a:hover {
+  text-decoration: underline !important;
+}
+
+.Cloth_sixe{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+}
+.cathidden{
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.maar-change{
+   
+   font-size: 22px !important;
+}
+
+/* pair it with container start from here */
+@media (min-width: 992px)
+{
+    .cloumns_sticky{
+        position: sticky;
+        z-index: 999;
+        height: 100%;
+        top: 120px;
+    }
+}
+/* pair it with container end here */
+
+.input-inner-changes{
+    border-radius: 5px !important;
+    border-style: solid !important;
+    border-color: grey !important;
+    border-style: 1px !important;
+}
+
+input-inner-changes:hover{
+    border-color: blue !important;
+    border-radius: 5px !important;
+    border-style: solid !important;
+}
+
+.innner-border-changes{
+     
+   border: 1px solid grey !important;
+   color: black;
+}
+
+.size{
+    /*font-size: 5px;*/
+}
+
+/* cart mein dropdown button css start from here */
+
+.dropdown .btn {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    font-weight: 500;
+    color: #333;
+    min-width: 120px;
+}
+
+.dropdown-menu a {
+    font-size: 14px;
+}
+
+.dropdown-toggle::after {
+    margin-left: 8px;
+}
+
+/* cart mein dropdown button css end here */
